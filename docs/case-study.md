@@ -35,3 +35,5 @@ Measured on the official PDF in December 2026. The section content is identical 
 ## What was not proven
 
 No chemist verified the text line by line. Tables and formulas come out as plain text and may lose their layout. The stored parser confidence is a fixed heuristic, not a measured probability.
+
+A few tests also carry a stray line at the end, because the PDF places a chapter heading or a figure caption before the next test's own heading. Known cases are 1.15, 6.14, 9.01 and 9.44. Their last page can be one too high for the same reason.
