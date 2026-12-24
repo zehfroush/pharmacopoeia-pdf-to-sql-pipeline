@@ -1,0 +1,35 @@
+name: tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    services:
+      mariadb:
+        image: mariadb:10.11
+        env:
+          MARIADB_ALLOW_EMPTY_ROOT_PASSWORD: "1"
+          MARIADB_DATABASE: jp
+        ports: ["3306:3306"]
+        options: >-
+          --health-cmd "healthcheck.sh --connect --innodb_initialized"
+          --health-interval 5s --health-timeout 5s --health-retries 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -t . -s tests
+      - name: Import the synthetic sample into an empty MariaDB, twice
+        run: |
+          python tests/make_sample_pdf.py sample.pdf
+          python -m jp_pipeline --pdf sample.pdf --skip-hash-check
+          cat sql/schema.sql sql/seed.sql output/import.sql output/import.sql \
+            sql/example_link_table.sql |
+            mysql -h 127.0.0.1 -u root --default-character-set=utf8mb4 jp
+          mysql -h 127.0.0.1 -u root -t jp < sql/verify.sql
+          test "$(mysql -h 127.0.0.1 -u root -N jp < sql/verify.sql | tail -6 | awk '{s+=$NF} END {print s}')" = 0

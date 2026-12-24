@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+output/
+data/*
+!data/SOURCE.md
+*.pdf
+*.zip
+*.log
+.ruff_cache/
