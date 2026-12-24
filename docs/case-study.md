@@ -16,7 +16,7 @@ Add official reference text to an existing application's database without changi
 
 ## A bug worth mentioning
 
-The first version set the last page of a test to "first page of the next test, minus one". When two tests share a page, that gives a last page before the first page. The end page now comes from the last page that holds text of that test, a regression test covers shared pages, and an inverted range stops the build.
+The first version set the last page of a test to "first page of the next test, minus one". When two tests share a page, that gives a last page before the first page. In the real output this affected 15 of the 97 tests. The end page now comes from the last page that holds text of that test, a regression test covers shared pages, and an inverted range stops the build.
 
 ## Results
 
@@ -27,6 +27,10 @@ The first version set the last page of a test to "first page of the next test, m
 | Percent signs repaired | 112 |
 | Real *m/z* kept | 50 |
 | Charge number *z* kept | 1 |
+| Import into an empty MariaDB 10.11, run twice | 97 tests, 944 sections |
+| Structural problems found by `sql/verify.sql` | 0 |
+
+Measured on the official PDF in December 2026. The section content is identical to the output of the original scripts, before the code was reorganised for this repository.
 
 ## What was not proven
 
