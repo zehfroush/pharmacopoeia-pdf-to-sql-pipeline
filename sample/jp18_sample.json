@@ -1,0 +1,118 @@
+{
+  "notice": "Source: Ministry of Health, Labour and Welfare, Japan, The Japanese Pharmacopoeia, 18th edition (English), https://www.mhlw.go.jp/content/11120000/000945683.pdf. Extracted and edited by Pouya Zehfroush using software. Not an official version. Not covered by the MIT licence of this repository.",
+  "source_sha256": "0242677d3e714f19e84adb982528d5382e9f9fe1a0db2fab58c6a844fb269f26",
+  "documents": [
+    {
+      "document_code": "1.03",
+      "official_title": "Chloride Limit Test",
+      "start_page": 27,
+      "end_page": 27,
+      "sections": [
+        {
+          "section_order": 1,
+          "section_code": "INTRO",
+          "parent_section_code": null,
+          "section_title": "Introduction",
+          "section_type": "description",
+          "start_page": 27,
+          "end_page": 27,
+          "raw_text": "Chloride Limit Test is a limit test for chloride contained in\ndrugs.\nIn each monograph, the permissible limit for chloride (as\nCl) is described in terms of percentage (z) in parentheses.",
+          "normalized_text": "Chloride Limit Test is a limit test for chloride contained in\ndrugs.\nIn each monograph, the permissible limit for chloride (as\nCl) is described in terms of percentage (%) in parentheses."
+        },
+        {
+          "section_order": 2,
+          "section_code": "1",
+          "parent_section_code": null,
+          "section_title": "Procedure",
+          "section_type": "procedure",
+          "start_page": 27,
+          "end_page": 27,
+          "raw_text": "Unless otherwise specified, transfer the quantity of the\nsample, directed in the monograph, to a Nessler tube, and\ndissolve it in a proper volume of water to make 40 mL. Add\n6 mL of dilute nitric acid and water to make 50 mL, and use\nthis solution as the test solution. Transfer the volume of 0.01\nmol/L hydrochloric acid VS, directed in the monograph, to\nanother Nessler tube, add 6 mL of dilute nitric acid and\nwater to make 50 mL, and use this solution as the control so-\nlution. When the test solution is not clear, filter both solu-\ntions by using the same procedure.\nAdd 1 mL of silver nitrate TS to the test solution and to\nthe control solution, mix well, and allow to stand for 5\nminutes protecting from light. Compare the opalescence\ndeveloped in both solutions against a black background by\nviewing downward or transversely.\nThe opalescence developed in the test solution is not more\nthan that of the control solution.",
+          "normalized_text": "Unless otherwise specified, transfer the quantity of the\nsample, directed in the monograph, to a Nessler tube, and\ndissolve it in a proper volume of water to make 40 mL. Add\n6 mL of dilute nitric acid and water to make 50 mL, and use\nthis solution as the test solution. Transfer the volume of 0.01\nmol/L hydrochloric acid VS, directed in the monograph, to\nanother Nessler tube, add 6 mL of dilute nitric acid and\nwater to make 50 mL, and use this solution as the control so-\nlution. When the test solution is not clear, filter both solu-\ntions by using the same procedure.\nAdd 1 mL of silver nitrate TS to the test solution and to\nthe control solution, mix well, and allow to stand for 5\nminutes protecting from light. Compare the opalescence\ndeveloped in both solutions against a black background by\nviewing downward or transversely.\nThe opalescence developed in the test solution is not more\nthan that of the control solution."
+        }
+      ]
+    },
+    {
+      "document_code": "2.42",
+      "official_title": "Congealing Point Determination",
+      "start_page": 56,
+      "end_page": 57,
+      "sections": [
+        {
+          "section_order": 1,
+          "section_code": "INTRO",
+          "parent_section_code": null,
+          "section_title": "Introduction",
+          "section_type": "description",
+          "start_page": 56,
+          "end_page": 56,
+          "raw_text": "The congealing point is the temperature measured by the\nfollowing method.",
+          "normalized_text": "The congealing point is the temperature measured by the\nfollowing method."
+        },
+        {
+          "section_order": 2,
+          "section_code": "1",
+          "parent_section_code": null,
+          "section_title": "Apparatus",
+          "section_type": "other",
+          "start_page": 56,
+          "end_page": 56,
+          "raw_text": "Use the apparatus illustrated in Fig. 2.42-1.",
+          "normalized_text": "Use the apparatus illustrated in Fig. 2.42-1."
+        },
+        {
+          "section_order": 3,
+          "section_code": "2",
+          "parent_section_code": null,
+          "section_title": "Procedure",
+          "section_type": "procedure",
+          "start_page": 56,
+          "end_page": 57,
+          "raw_text": "Transfer the sample into sample container B up to the\nmarked line C. When the sample is solid, melt the sample by\nheating to a temperature not higher than 209C above the ex-\npected congealing point, and transfer to B. Fill the glass or\nplastic bath D with water at a temperature about 59C below\nthe expected congealing point. When the sample is liquid at\nroom temperature, fill bath D with water at a temperature\nbetween 109C and 159C lower than the expected congealing\npoint.\nFig. 2.42-1\nInsert the sample container B containing the sample into\ncylinder A. Adjust the immersion line H of thermometer F\nto the same level of the meniscus of the sample. After cool-\ning the sample to about 59C above the expected congealing\npoint, move vertically the stirrer E at the rate of about 60 to\n80 strokes per minute, and observe the thermometer readings\nat 30-second intervals. The temperature falls gradually. Dis-\ncontinue stirring, when an appreciable amount of crystals\nhas formed and the temperature is constant or has begun to\nrise. Usually, read the maximum temperature (reading of F),\nthat is constant for a while after a rise of temperature. If no\nrise of temperature occurs, read the temperature that is con-\nstant for a while. The average of not less than four consecu-\ntive readings that lie within a range of 0.29C constitutes the\ncongealing point.",
+          "normalized_text": "Transfer the sample into sample container B up to the\nmarked line C. When the sample is solid, melt the sample by\nheating to a temperature not higher than 20°C above the ex-\npected congealing point, and transfer to B. Fill the glass or\nplastic bath D with water at a temperature about 5°C below\nthe expected congealing point. When the sample is liquid at\nroom temperature, fill bath D with water at a temperature\nbetween 10°C and 15°C lower than the expected congealing\npoint.\nFig. 2.42-1\nInsert the sample container B containing the sample into\ncylinder A. Adjust the immersion line H of thermometer F\nto the same level of the meniscus of the sample. After cool-\ning the sample to about 5°C above the expected congealing\npoint, move vertically the stirrer E at the rate of about 60 to\n80 strokes per minute, and observe the thermometer readings\nat 30-second intervals. The temperature falls gradually. Dis-\ncontinue stirring, when an appreciable amount of crystals\nhas formed and the temperature is constant or has begun to\nrise. Usually, read the maximum temperature (reading of F),\nthat is constant for a while after a rise of temperature. If no\nrise of temperature occurs, read the temperature that is con-\nstant for a while. The average of not less than four consecu-\ntive readings that lie within a range of 0.2°C constitutes the\ncongealing point."
+        },
+        {
+          "section_order": 4,
+          "section_code": "3",
+          "parent_section_code": null,
+          "section_title": "Note",
+          "section_type": "other",
+          "start_page": 57,
+          "end_page": 57,
+          "raw_text": "If a state of super cooling is anticipated, rub the inner wall\nof bath B or put a small fragment of the solid sample into\nbath B for promoting the congealment, when the tempera-\nture approaches near the expected congealing point.",
+          "normalized_text": "If a state of super cooling is anticipated, rub the inner wall\nof bath B or put a small fragment of the solid sample into\nbath B for promoting the congealment, when the tempera-\nture approaches near the expected congealing point."
+        }
+      ]
+    },
+    {
+      "document_code": "2.43",
+      "official_title": "Loss on Ignition Test",
+      "start_page": 57,
+      "end_page": 57,
+      "sections": [
+        {
+          "section_order": 1,
+          "section_code": "INTRO",
+          "parent_section_code": null,
+          "section_title": "Introduction",
+          "section_type": "description",
+          "start_page": 57,
+          "end_page": 57,
+          "raw_text": "Loss on Ignition Test is a method to measure the loss in\nmass when the sample is ignited under the conditions speci-\nfied in each monograph. This method is usually applied to\ninorganic drugs which lose a part of the components or im-\npurities during ignition.\nThe description, for example, ``40.0 – 52.0z (1 g, 450 –\n5509C, 3 hours)'' in a monograph, indicates that the loss in\nmass is 400 to 520 mg per g of the substance in the test in\nwhich about 1 g of the substance is weighed accurately and\nignited between 4509C and 5509C for 3 hours.",
+          "normalized_text": "Loss on Ignition Test is a method to measure the loss in\nmass when the sample is ignited under the conditions speci-\nfied in each monograph. This method is usually applied to\ninorganic drugs which lose a part of the components or im-\npurities during ignition.\nThe description, for example, ``40.0 – 52.0% (1 g, 450 –\n550°C, 3 hours)'' in a monograph, indicates that the loss in\nmass is 400 to 520 mg per g of the substance in the test in\nwhich about 1 g of the substance is weighed accurately and\nignited between 450°C and 550°C for 3 hours."
+        },
+        {
+          "section_order": 2,
+          "section_code": "1",
+          "parent_section_code": null,
+          "section_title": "Procedure",
+          "section_type": "procedure",
+          "start_page": 57,
+          "end_page": 57,
+          "raw_text": "Previously ignite a crucible or a dish of platinum, quartz\nor porcelain to constant mass, at the temperature directed in\nthe monograph, and weigh accurately after cooling.\nTake the sample within the range of ±10z of the amount\ndirected in the monograph, transfer into the above ignited\ncontainer, and weigh it accurately. Ignite under the condi-\ntions directed in the monograph, and, after cooling, reweigh\naccurately. Use a desiccator (silica gel) for the cooling.",
+          "normalized_text": "Previously ignite a crucible or a dish of platinum, quartz\nor porcelain to constant mass, at the temperature directed in\nthe monograph, and weigh accurately after cooling.\nTake the sample within the range of ±10% of the amount\ndirected in the monograph, transfer into the above ignited\ncontainer, and weigh it accurately. Ignite under the condi-\ntions directed in the monograph, and, after cooling, reweigh\naccurately. Use a desiccator (silica gel) for the cooling."
+        }
+      ]
+    }
+  ]
+}

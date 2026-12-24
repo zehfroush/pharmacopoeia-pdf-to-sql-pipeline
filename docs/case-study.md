@@ -34,6 +34,6 @@ Measured on the official PDF in December 2026. The section content is identical 
 
 ## What was not proven
 
-No chemist verified the text line by line. Tables and formulas come out as plain text and may lose their layout. The stored parser confidence is a fixed heuristic, not a measured probability.
+No chemist verified the text line by line. Tables and formulas come out as plain text and may lose their layout. In test 2.45, for example, a fraction is flattened onto two lines. Accented letters are not repaired: *Abbé* comes out as `Abbáe`, and eight such cases were found in tests 2.45, 9.41 and 9.43. The stored parser confidence is a fixed heuristic, not a measured probability.
 
 A few tests also carry a stray line at the end, because the PDF places a chapter heading or a figure caption before the next test's own heading. Known cases are 1.15, 6.14, 9.01 and 9.44. Their last page can be one too high for the same reason.

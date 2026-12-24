@@ -29,6 +29,10 @@ A pharmacopoeia is the official rulebook for testing medicines. A laboratory app
 
 A percent sign that silently becomes a letter is a serious error in a laboratory reference. All 163 isolated `z` characters in the source were reviewed: 112 are percent signs, 50 belong to *m/z*, and one is a charge number. The rules encode exactly that result.
 
+## See the result
+
+[sample/](sample/README.md) shows three finished tests, with raw and repaired text side by side. No installation needed.
+
 ## How it stays trustworthy
 
 - **It stops instead of guessing.** A missing heading, an unexplained `z`, an empty section or a page range that runs backwards ends the run, and no SQL is written.
@@ -78,6 +82,7 @@ Every push runs the tests and imports this sample into an empty MariaDB twice, t
 | `jp_pipeline/normalize.py` | glyph repair |
 | `jp_pipeline/sections.py` | section tree and section types |
 | `jp_pipeline/sql_writer.py` | SQL output |
+| `sample/` | finished output for three tests |
 | `sql/` | schema, sandbox seed, verification queries, example link table |
 | [docs/case-study.md](docs/case-study.md) | the engineering story and its limits |
 | [docs/database.md](docs/database.md) | tables and import notes |
@@ -92,6 +97,6 @@ Every push runs the tests and imports this sample into an empty MariaDB twice, t
 
 The code is released under the [MIT licence](LICENSE). It depends on [PyMuPDF](https://github.com/pymupdf/PyMuPDF), which is licensed separately under AGPL-3.0 or a commercial licence. If you distribute a product or run a service that includes PyMuPDF, check its terms.
 
-The PDF and the extracted text are not included. See [data/SOURCE.md](data/SOURCE.md).
+The PDF and the full extracted text are not included. The three sample tests come from the Japanese Ministry of Health, Labour and Welfare and keep [their own terms](sample/README.md#source-and-terms); the MIT licence does not cover them.
 
 Built by [Pouya Zehfroush](https://github.com/zehfroush), with AI assistance for coding and review.

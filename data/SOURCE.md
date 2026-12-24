@@ -1,6 +1,6 @@
 # Source file
 
-The PDF is not included in this repository.
+The PDF is not included in this repository. Only the text of three tests is, in [sample/](../sample/README.md).
 
 - Title: The Japanese Pharmacopoeia, Eighteenth Edition (English), General Tests, Processes and Apparatus
 - Publisher: Ministry of Health, Labour and Welfare, Japan (MHLW)
